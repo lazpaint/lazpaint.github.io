@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="generator" content="Hugo 0.119.0">
+    <meta name="generator" content="Hugo 0.147.5">
     <link rel="alternate" href="https://lazpaint.github.io/last/" hreflang="en" />
     
     <link rel="apple-touch-icon" sizes="180x180" href="../img/apple-touch-icon.png"/>
@@ -37,91 +37,40 @@
             <div class="menu">
                     <a href="https://lazpaint.blogspot.com/" class="button">Blog</a>&nbsp;
                     <a href="../last/" class="button success">Last changes</a>&nbsp;
-                    <a href="https://wiki.freepascal.org/LazPaint" class="button">Documentation</a>&nbsp;
+                    <a href="../documentation/" class="button">Documentation</a>&nbsp;
                     <a href="../" class="button">Download</a>&nbsp;
                     <a href="https://lazpaint.blogspot.com/p/screenshots.html" class="button">Screenshots</a>&nbsp;
                     <a href="https://forum.lazarus.freepascal.org/index.php/board,46.0.html" class="button">Forum</a>&nbsp;
                     <a href="https://www.facebook.com/LazPaint" class="button facebook">f</a>
             </div>
     </div>
+
 <main id="main">
 	<div class="download">
 		<div class="content center">
-			<h1>LazPaint 7.2.2</h1>
+			<h1>LazPaint v7.3</h1>
 			<div><a class="button github" href="https://github.com/bgrabitmap/lazpaint">GitHub</a></div>
-			<div class="changes">• completed Czech translation
-• compilation fixes for Debian and legacy LCL
-• Linux shortcut: specify file parameter
-
-Changes in 7.2.1:
-• adapt quick save shortcut on MacOS
-• translations : German, Portuguese, Chinese, Dutch, Spanish
-• added &#34;-screenshot&#34; command line
-• libavif dll
-• multi click on text (https://github.com/bgrabitmap/lazpaint/issues/266)
-• fix in Python scripting (dialog.py)
-• added &#34;-editor&#34; parameter
-
-Changes in 7.2:
-• MacOS: handle right-click on layerstack
-• MacOS: fixed light theme interface
-• MacOS: avoid key binding conflict with CMD-H
-• interface: handle cancel language or icon size change
-• interface: restore main form after embedded editor
-• interface: restore selection tool after delete
-• interface: fix shift-arrows in file list
-• interface: handle right click on switch color button
-• interface: remember docked toolbox visibility
-• interface: center on zoom fit
-• interface: less margin to select outside of color circle
-• interface: tooltip on arrow start/end
-• interface: show hotkey in toolbar
-• interface: update workspace when resizing/rotating
-• interface: handle keys in embedded editors
-• interface: prevent ALT key from opening menu
-• interface: handle ALT-wheel only when applicable
-• interface: keep fill options visible when changing opacity
-• layer stack: tooltip for visible and opacity controls
-• blend mode: removed horizontal scrollbar in blend mode lists
-• language: tool shortcuts for Cyrillic keyboard
-• language: translation of color description
-• language: completed Russian translation
-• file: prevent saving incorrect filename
-• file: handle path in file textbox
-• file: generate new filename with number
-• file: added quick save action (Ctlr-Q shortcut)
-• file: overwrite prompt when saving palette
-• file: experimental support for AVIF format
-• file: show save prompt when drag&#39;n&#39;drop image to the program
-• file: save CUR and ICO with command line
-• SVG: close path when export as SVG
-• SVG: fixed RTL text export
-• new file: better handling of ratios
-• motion blur: fixed sticky mouse click
-• canvas size: restrict percent to max accepted size
-• tools: update shape when pressing/releasing SHIFT key
-• tools: ignore 0 alpha with solid colors
-• tools: improved hints timing
-• tools: disambiguation of shortcut keys (Y, K, F and R)
-• deformation grid tool: handle extreme deformation
-• déformation grid tool: ESCAPE to exit tool
-• layer perspective tool: change cursor when hovering points
-• layer tools: delete current layer with DELETE key
-• rectangle tool: fixed bug when changing join type
-• text tool: update when change antialiasing
-• text tool: provide text style, bidi mode, vertical alignment in toolbar
-• text tool: allow travel mode with space
-• text tool: display flipped text
-• vector tools: avoid error after rasterizing
-• polygon/closed curve tools: hide center point when ALT key pressed
-• polyline/opened curve tool: don&#39;t reopen shape
-• poly tools: added RIGHT-click hint
-• selection tools: deselect when ESCAPE pressed and selection layer empty
-• selection tools: keep selection mode after undo/redo
-• rectangle selection tool: include ratio of current image
-• selection pen: show circular cursor
-• filter: added negative angle for twirl
-• script: ignore some Python errors</div>
+			<div class="changes">• fixes for high DPI
+• binding keys (digits) to colors #566
+• compilation fix for newer FPC / LCL
+• runtime fix for Qt #529
+• improve safety of Python scripts
+• enable or disable preview in filter windows #554
+• Turkish translation
+• add hypocycloid in Render menu #557
+• increase maximum shape per layer #578 
+• auto-switch between selection tools
+• fixed deformation grid error #586
+• fixed blank print error #376
+• adapt print UI on Linux #584
+• fix selection with vertical text alignment
+• fix euro symbol with AltGr #536
+• add superformula layer #563
+• easy of use for beginners #543
+• aliasing option for shapes #111
+• increase canvas size when pasting #577
+• increase max shape count #578
+• complete translations</div>
 		</div>
 	</div>
 </main>

@@ -4,7 +4,16 @@
     <title>download_lazpaint</title>
     <link>https://lazpaint.github.io/fi/</link>
     <description>Recent content on download_lazpaint</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>fi</language><atom:link href="https://lazpaint.github.io/fi/index.xml" rel="self" type="application/rss+xml" />
+    <generator>Hugo</generator>
+    <language>fi</language>
+    <lastBuildDate>Mon, 26 May 2025 13:41:08 +0200</lastBuildDate>
+    <atom:link href="https://lazpaint.github.io/fi/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>documentation</title>
+      <link>https://lazpaint.github.io/fi/documentation/</link>
+      <pubDate>Mon, 26 May 2025 13:41:08 +0200</pubDate>
+      <guid>https://lazpaint.github.io/fi/documentation/</guid>
+      <description></description>
+    </item>
   </channel>
 </rss>
