@@ -48,29 +48,40 @@
 <main id="main">
 	<div class="download">
 		<div class="content center">
-			<h1>LazPaint v7.3</h1>
+			<h1>LazPaint 7.4</h1>
 			<div><a class="button github" href="https://github.com/bgrabitmap/lazpaint">GitHub</a></div>
-			<div class="changes">• fixes for high DPI
-• binding keys (digits) to colors #566
-• compilation fix for newer FPC / LCL
-• runtime fix for Qt #529
-• improve safety of Python scripts
-• enable or disable preview in filter windows #554
-• Turkish translation
-• add hypocycloid in Render menu #557
-• increase maximum shape per layer #578 
-• auto-switch between selection tools
-• fixed deformation grid error #586
-• fixed blank print error #376
-• adapt print UI on Linux #584
-• fix selection with vertical text alignment
-• fix euro symbol with AltGr #536
-• add superformula layer #563
-• easy of use for beginners #543
-• aliasing option for shapes #111
-• increase canvas size when pasting #577
-• increase max shape count #578
-• complete translations</div>
+			<div class="changes">New features and improvements
+
+• Nearest-neighbor resizing: a new option keeps pixel edges sharp, which is especially useful for pixel art.
+• Annotation-ready layer: an option in the File menu automatically adds an empty layer when you open a single-layer image. It is off by default, and multi-layer documents are left unchanged.
+• Clone stamp: the source point marker can now stay visible between brush strokes. LazPaint remembers this choice.
+• Print preview: arrow buttons let you move the image. You can also drag the image with the mouse when it extends beyond the page.
+• User interface: dark themes are detected more reliably, and menu labels and hints are clearer. On multi-monitor setups, information windows now open on the screen where LazPaint is.
+
+New scripts (Script menu)
+
+• Render: square, rectangular, isometric and hexagonal grids, checkerboard (plain or textured), stripes, halftone and spiral. Grids and patterns are computed in one step, whatever their size.
+• Guides: rule of thirds and golden ratio, as vector lines that can be edited afterwards.
+• Photo: vignette, sepia, duotone, and a frame in plain color or with a texture such as wood.
+• Layer effects: outer glow and bevel.
+• Image list: resize or convert the checked images. If some result files already exist, LazPaint asks once whether to replace them.
+• Animation: turn an animated GIF into a sprite sheet, or a sprite sheet into an animated GIF.
+
+Fixes
+
+• Windows: updated the WebP library to version 1.6.0, which fixes a security vulnerability when opening malicious WebP images (CVE-2023-4863).
+• Turning off a filter preview now restores the main image correctly, including with offset layers.
+• Shortcuts no longer switch tools while a mouse button is held down, which prevents errors while drawing.
+• Fixed errors when undoing or redoing while a selection or shape is being created, and when loading a selection.
+• Fixed a texture problem in the Shaded map filter that could cause an error when the fill was changed later.
+• The print dialog can be used again after a print service error. The palette now correctly receives the Ctrl and Alt keys.
+• Linux / GTK2: the Text tool now supports input methods, notably for Chinese, Japanese and Korean characters.
+• Qt6: fixed display problems and restoring the height of the main window.
+• Animated GIF: semi-transparent pixels are no longer lost in frames added after the first one.
+
+Downloads
+
+LazPaint 7.4 is provided for Windows (installer and portable archives, 32 and 64-bit), Linux x86_64 (GTK2 and Qt5, .deb and portable archives) and macOS (universal DMG, Intel and Apple Silicon). For other platforms (Linux ARM, Linux 32-bit, FreeBSD, OpenBSD), the 7.3 binaries remain available on the 7.3 release: https://github.com/bgrabitmap/lazpaint/releases/tag/v7.3.</div>
 		</div>
 	</div>
 </main>
